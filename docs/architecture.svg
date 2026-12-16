@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="881" height="900" viewBox="0 0 881 900" role="img" aria-labelledby="title description">
+  <title id="title">The proxy filters prompts before the mock model and checks responses before restoring private values.</title>
+  <desc id="description">Incoming prompt → Input guard. Input guard → Stop before calling the model (Blocked). Input guard → Replace sensitive values with placeholders (Allowed). Replace sensitive values with placeholders → Mock model. Mock model → Output action guard. Output action guard → Withhold the response (Blocked). Output action guard → Restore placeholders (Allowed). Restore placeholders → Return the response to the agent.</desc>
+  <style>
+    svg{--bg:#f8fafc;--outline:#c8d7e6;--surface:#fff;--ink:#102947;--soft:#38516c;--border:#a4b9cf;--inverted:#fff;--slate:#526e8a;--cluster:#eef3f9;--tile:#fff}
+    .blue{color:#255cbd}.green{color:#007569}.violet{color:#6747b3}.amber{color:#aa4d11}.red{color:#af3947}.ink{color:var(--ink)}.gray{color:var(--slate)}
+    .page{fill:var(--bg);stroke:var(--outline);stroke-width:1.8}.panel{fill:var(--cluster);stroke:var(--border);stroke-width:1.5;stroke-dasharray:6 5}
+    .node{fill:var(--surface);stroke:currentColor;stroke-opacity:.62;stroke-width:1.8}
+    text{font-family:"Segoe UI","Helvetica Neue",Arial,sans-serif;text-anchor:middle;font-size:18px;font-weight:600;fill:var(--ink)}
+    .sub{font-size:17px;font-weight:400;fill:var(--soft)}.head{font-size:17px;fill:var(--soft)}.badge{font-size:16px;fill:currentColor}
+    .edge,.glyph{stroke:currentColor;stroke-width:2.65;fill:none;stroke-linecap:round;stroke-linejoin:round}
+    .dash{stroke-dasharray:7 6}.edge-bg{stroke:var(--bg);stroke-width:6;fill:none}.arrow{fill:currentColor;stroke:currentColor;stroke-width:1;stroke-linejoin:round}
+    .well{fill:currentColor;fill-opacity:.10}.pill{fill:var(--tile);stroke:currentColor;stroke-opacity:.36;stroke-width:1.2}
+    .ink .node{fill:var(--ink);stroke:var(--ink)}.ink text{fill:var(--inverted)}.ink use{color:var(--inverted)}.ink .well{fill:var(--inverted);fill-opacity:.15}
+    @media(prefers-color-scheme:dark){
+      svg{--bg:#0e1928;--outline:#344862;--surface:#1a2b41;--ink:#e2efff;--soft:#c4d4e9;--border:#526b88;--inverted:#10213a;--slate:#a3bad2;--cluster:#132235;--tile:#14243a}
+      .blue{color:#94baff}.green{color:#64dfc6}.violet{color:#c4adff}.amber{color:#ffbc7f}.red{color:#ff9eac}
+    }
+  </style>
+  <defs>
+    <g id="i-check" class="glyph"><circle cx="24" cy="24" r="20"/><path d="m14 24 7 7 14-15"/></g>
+    <g id="i-chip" class="glyph"><rect x="9" y="9" width="30" height="30" rx="5"/><path d="M17 17h14v14H17ZM17 3v6m14-6v6m-14 30v6m14-6v6M3 17h6m-6 14h6m30-14h6m-6 14h6"/></g>
+    <g id="i-db" class="glyph"><ellipse cx="24" cy="10" rx="17" ry="6"/><path d="M7 10v28c0 8 34 8 34 0V10M7 24c0 8 34 8 34 0"/></g>
+    <g id="i-doc" class="glyph"><path d="M10 4h19l9 9v31H10zM28 4v11h10M16 22h15M16 29h15M16 36h9"/></g>
+    <g id="i-shield" class="glyph"><path d="M24 3 6 10v10q0 15 18 25 18-10 18-25V10zM15 23l6 6 12-13"/></g>
+    <g id="i-split" class="glyph"><path d="M5 24h9q9 0 11-8t11-7h7l-6-6m6 6-6 6M14 24q9 0 11 8t11 7h7l-6-6m6 6-6 6"/></g>
+    <g id="i-stop" class="glyph"><circle cx="24" cy="24" r="20"/><path d="m17 17 14 14m0-14L17 31"/></g>
+  </defs>
+  <rect x="1" y="1" width="879" height="898" rx="22" class="page"/>
+  <g transform="translate(26 26)">
+    <g class="gray"><path d="M198,68.29 C198,78.43 198,89.78 198,100.66" class="edge-bg"/><path d="M198,68.29 C198,78.43 198,89.78 198,100.66" class="edge"/><polygon class="arrow" points="201.61,100.32 198,110.62 194.4,100.32"/></g>
+    <g class="red"><path d="M184.77,183.41 C176.65,203.89 166.11,230.51 156.99,253.53" class="edge-bg"/><path d="M184.77,183.41 C176.65,203.89 166.11,230.51 156.99,253.53" class="edge"/><polygon class="arrow" points="160.41,254.68 153.27,262.93 153.71,252.03"/></g>
+    <g class="green"><path d="M251.16,183.41 C286.49,205.62 333.29,235.04 371.83,259.26" class="edge-bg"/><path d="M251.16,183.41 C286.49,205.62 333.29,235.04 371.83,259.26" class="edge"/><polygon class="arrow" points="373.36,255.96 380.16,264.5 369.53,262.07"/></g>
+    <g class="gray"><path d="M443,343.34 C443,353.54 443,364.74 443,375.44" class="edge-bg"/><path d="M443,343.34 C443,353.54 443,364.74 443,375.44" class="edge"/><polygon class="arrow" points="446.61,375.33 443,385.63 439.4,375.33"/></g>
+    <g class="gray"><path d="M443,458.29 C443,468.43 443,479.77 443,490.65" class="edge-bg"/><path d="M443,458.29 C443,468.43 443,479.77 443,490.65" class="edge"/><polygon class="arrow" points="446.61,490.31 443,500.61 439.4,490.31"/></g>
+    <g class="red"><path d="M429.46,573.28 C421.08,593.89 410.19,620.66 400.96,643.37" class="edge-bg"/><path d="M429.46,573.28 C421.08,593.89 410.19,620.66 400.96,643.37" class="edge"/><polygon class="arrow" points="404.31,644.7 397.09,652.89 397.63,641.99"/></g>
+    <g class="green"><path d="M494.78,573.47 C529.36,595.83 575.07,625.38 611.8,649.13" class="edge-bg"/><path d="M494.78,573.47 C529.36,595.83 575.07,625.38 611.8,649.13" class="edge"/><polygon class="arrow" points="613.39,645.86 620.08,654.48 609.47,651.91"/></g>
+    <g class="gray"><path d="M675,725.2 C675,735.26 675,746.54 675,757.5" class="edge-bg"/><path d="M675,725.2 C675,735.26 675,746.54 675,757.5" class="edge"/><polygon class="arrow" points="678.61,757.34 675,767.64 671.4,757.34"/></g>
+    <g class="ink"><rect class="node" x="83.5" y="0" width="229" height="68" rx="14"/><circle class="well" cx="114.5" cy="34" r="20"/><use xlink:href="#i-doc" transform="translate(101.3,20.8) scale(.55)"/><text x="219" y="40" class="main">Incoming prompt</text></g>
+    <g class="amber"><rect class="node" x="108.5" y="114.99" width="179" height="68" rx="14"/><circle class="well" cx="139.5" cy="148.99" r="20"/><use xlink:href="#i-split" transform="translate(126.3,135.79) scale(.55)"/><text x="219" y="154.99" class="main">Input guard</text></g>
+    <g class="red"><rect class="node" x="0" y="266.99" width="274" height="76" rx="14"/><circle class="well" cx="31" cy="304.99" r="20"/><use xlink:href="#i-stop" transform="translate(17.8,291.79) scale(.55)"/><text x="158" y="299.49" class="main">Stop before calling the</text><text x="158" y="322.49" class="main">model</text></g>
+    <g class="violet"><rect class="node" x="301.5" y="266.99" width="283" height="76" rx="14"/><circle class="well" cx="332.5" cy="304.99" r="20"/><use xlink:href="#i-shield" transform="translate(319.3,291.79) scale(.55)"/><text x="464" y="299.49" class="main">Replace sensitive values</text><text x="464" y="322.49" class="main">with placeholders</text></g>
+    <g class="violet"><rect class="node" x="350.5" y="389.99" width="185" height="68" rx="14"/><circle class="well" cx="381.5" cy="423.99" r="20"/><use xlink:href="#i-chip" transform="translate(368.3,410.79) scale(.55)"/><text x="464" y="429.99" class="main">Mock model</text></g>
+    <g class="amber"><rect class="node" x="316" y="504.99" width="254" height="68" rx="14"/><circle class="well" cx="347" cy="538.99" r="20"/><use xlink:href="#i-split" transform="translate(333.8,525.79) scale(.55)"/><text x="464" y="544.99" class="main">Output action guard</text></g>
+    <g class="green"><rect class="node" x="245" y="656.99" width="274" height="68" rx="14"/><circle class="well" cx="276" cy="690.99" r="20"/><use xlink:href="#i-check" transform="translate(262.8,677.79) scale(.55)"/><text x="403" y="696.99" class="main">Withhold the response</text></g>
+    <g class="green"><rect class="node" x="546" y="656.99" width="258" height="68" rx="14"/><circle class="well" cx="577" cy="690.99" r="20"/><use xlink:href="#i-db" transform="translate(563.8,677.79) scale(.55)"/><text x="696" y="696.99" class="main">Restore placeholders</text></g>
+    <g class="green"><rect class="node" x="521" y="771.99" width="308" height="76" rx="14"/><circle class="well" cx="552" cy="809.99" r="20"/><use xlink:href="#i-check" transform="translate(538.8,796.79) scale(.55)"/><text x="696" y="804.49" class="main">Return the response to the</text><text x="696" y="827.49" class="main">agent</text></g>
+    <g class="red"><rect class="pill" x="178.76" y="209.99" width="83" height="30" rx="10"/><text x="220.26" y="230.59" class="badge">Blocked</text></g>
+    <g class="green"><rect class="pill" x="346.45" y="209.99" width="85" height="30" rx="10"/><text x="388.95" y="230.59" class="badge">Allowed</text></g>
+    <g class="red"><rect class="pill" x="423.76" y="599.99" width="83" height="30" rx="10"/><text x="465.26" y="620.59" class="badge">Blocked</text></g>
+    <g class="green"><rect class="pill" x="590.6" y="599.99" width="85" height="30" rx="10"/><text x="633.1" y="620.59" class="badge">Allowed</text></g>
+  </g>
+</svg>
